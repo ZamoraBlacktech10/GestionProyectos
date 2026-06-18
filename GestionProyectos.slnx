@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GestionProyectos.Business/GestionProyectos.Business.csproj" />
+  <Project Path="GestionProyectos.Commom/GestionProyectos.Commom.csproj" />
+  <Project Path="GestionProyectos.DataAccess/GestionProyectos.DataAccess.csproj" />
+  <Project Path="GestionProyectos.UI/GestionProyectos.UI.csproj" />
+</Solution>
